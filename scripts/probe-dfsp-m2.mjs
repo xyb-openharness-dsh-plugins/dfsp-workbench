@@ -233,7 +233,14 @@ async function main() {
     });
     await page.waitForFunction(() => document.querySelectorAll('.trial-card').length > 0, { timeout: 3000 });
 
-    const trialCount = await page.evaluate(() => document.querySelectorAll('.trial-card').length);
+    const trialStats = await page.evaluate(() => {
+      const card = document.querySelector('.trial-card');
+      const score = card?.querySelector('.score')?.textContent || '';
+      const denom = card?.querySelector('.denom')?.textContent || '';
+      return { count: document.querySelectorAll('.trial-card').length, score, denom };
+    });
+    const trialCount = trialStats.count;
+    const hasScore = /%/.test(trialStats.score) && trialStats.score.includes('登记字段符合度') && trialStats.denom.includes('项对得上');
     const hasTiers = await page.evaluate(() => {
       const badges = Array.from(document.querySelectorAll('.tier-badge')).map((b) => b.textContent);
       return badges.some((t) => t.includes('优先核对')) || badges.some((t) => t.includes('可讨论'));
@@ -241,7 +248,7 @@ async function main() {
     const hasDisclaimer = await page.evaluate(() => {
       return document.body.innerText.includes('待确认项需核对方案原文');
     });
-    t('TRIALS_FOUR_SEGMENTS', '临床试验 35 号四段链路齐备且展示四档分层与第三状态', trialCount >= 1 && hasTiers && hasDisclaimer, { trialCount });
+    t('TRIALS_FOUR_SEGMENTS', '临床试验 35 号四段链路与评分方块/固定分母行齐备', trialCount >= 1 && hasScore && hasTiers && hasDisclaimer, trialStats);
 
     // 收藏功能 (saved_trial)
     await page.evaluate(() => {

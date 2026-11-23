@@ -2,6 +2,10 @@
 
 只增不删；每条写清"改了什么 + 为什么 + 用户可见结果"。版本号与 VERSION、package.json 三处必须一致。
 
+## 0.1.3 — 2026-11-23
+
+- fix(trials): 补齐 `trial-match.js` 分母计数 `comparedCount`（待确认不进分母、`< 2` 返回 `pct = null`）与招募/研究类型真实判断；在临床试验卡片中恢复 35 号四件套左侧评分方块（`.score`）与固定分母行（`.denom`），并补充单测与 `TRIALS_FOUR_SEGMENTS` 浏览器断言。
+
 ## 0.1.2 — 2026-11-23
 
 - fix(client): 修复 `host?.desktopWorkbenches` 直接挂载服务方法导致的「AI 对话」按钮永久禁用与右侧空白面板常驻问题；

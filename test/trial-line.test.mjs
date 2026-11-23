@@ -57,10 +57,17 @@ test('trial-line: 前端 trial-match.js 待确认项按 0 计且缺档案字段�
   const resConfirmed = evaluator.evaluate(mockTrial, { fusionStatus: 'COL1A1-PDGFB 融合阳性' });
   assert.equal(resConfirmed.tier, '优先核对');
   assert.equal(resConfirmed.band, '字段都对得上');
+  assert.equal(typeof resConfirmed.pct, 'number');
+  assert.equal(resConfirmed.pct, 100);
+  assert.equal(resConfirmed.comparedCount >= 2, true);
   assert.ok(resConfirmed.honestyNote.includes('登记状态未核实'));
 
   // 2. 档案缺失融合基因
   const resMissing = evaluator.evaluate(mockTrial, {});
   assert.ok(resMissing.items.some((i) => i.state === '?'));
   assert.ok(resMissing.note.includes('这不是入组资格'));
+
+  // 3. 可对照项 < 2 不给百分数
+  const resTooFew = evaluator.evaluate({ title: 'DFSP Study' }, {});
+  assert.equal(resTooFew.pct, null);
 });

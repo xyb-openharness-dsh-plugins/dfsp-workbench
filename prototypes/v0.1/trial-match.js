@@ -484,13 +484,33 @@
     }
 
     // 3. 招募状态
-    items.push({
-      label: "招募中状态（以官方登记页为准 · 未核实）",
-      state: "✓",
-      got: trial.status || "招募中"
-    });
+    var rawStatus = String(trial.overallStatus || trial.status || "").trim();
+    if (!rawStatus || /^UNKNOWN$/i.test(rawStatus)) {
+      items.push({
+        label: "招募中状态（以官方登记页为准 · 未核实）",
+        state: "?",
+        got: "快照未明确招募状态，标为待确认，需核方案原文"
+      });
+    } else {
+      var recruiting = /招募中|RECRUITING|NOT_YET_RECRUITING|ENROLLING_BY_INVITATION/i.test(rawStatus);
+      items.push({
+        label: "招募中状态（以官方登记页为准 · 未核实）",
+        state: recruiting ? "✓" : "✕",
+        got: rawStatus
+      });
+    }
 
-    // 4. 国内中心偏好
+    // 4. 研究类型 / 分期字段（若快照提供）
+    var rawType = String(trial.studyType || "").trim();
+    if (rawType) {
+      items.push({
+        label: "研究类型（登记库字段 studyType）",
+        state: /^(INTERVENTIONAL|OBSERVATIONAL)$/i.test(rawType) ? "✓" : "?",
+        got: rawType
+      });
+    }
+
+    // 5. 国内中心偏好
     if (chinaOnly) {
       items.push({
         label: "包含中国境内研究中心",
@@ -501,22 +521,30 @@
     }
 
     var hardFail = items.some(function (i) { return i.hard && i.state === "✕"; });
-    var confirmedPass = items.filter(function (i) { return i.state === "✓"; }).length;
+    var comparable = items.filter(function (i) { return i.state !== "?"; });
+    var comparedCount = comparable.length;
+    var confirmedPass = comparable.filter(function (i) { return i.state === "✓"; }).length;
     var unknownCount = items.filter(function (i) { return i.state === "?"; }).length;
     var total = items.length;
 
-    var pct = Math.round((confirmedPass / total) * 100);
+    var pct;
+    if (comparedCount < 2) {
+      pct = null;
+    } else if (hardFail || !isRel) {
+      pct = 0;
+    } else {
+      pct = Math.round((confirmedPass / comparedCount) * 100);
+    }
+
     var tier = "可讨论";
     var band = "部分对得上";
 
     if (hardFail || !isRel) {
       tier = "暂不匹配";
       band = "部分对得上";
-      pct = Math.min(pct, 30);
-    } else if (unknownCount >= 2) {
+    } else if (comparedCount < 2 || unknownCount >= 2) {
       tier = "信息不足待补";
       band = "部分对得上";
-      pct = 0;
     } else if (pct >= 75) {
       tier = "优先核对";
       band = "字段都对得上";
@@ -539,8 +567,12 @@
       tier: tier,
       band: band,
       pct: pct,
+      matchedCount: confirmedPass,
+      comparedCount: comparedCount,
+      unknownCount: unknownCount,
+      totalCount: total,
       items: items,
-      match_notes: "符合 " + confirmedPass + "/" + total + " 项指标",
+      match_notes: "符合 " + confirmedPass + "/" + comparedCount + " 项已对照指标（待确认 " + unknownCount + " 项不进分母）",
       status_note: honestyNote,
       honestyNote: honestyNote,
       disclaimer: disclaimer,

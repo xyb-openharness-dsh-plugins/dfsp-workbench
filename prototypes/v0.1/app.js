@@ -818,13 +818,22 @@
         var tid = tr.trial_id || tr.nctId;
         var isSaved = !!self.state.savedTrials[tid] || (p && p.savedTrials && p.savedTrials.some(function (s) { return s.recordId === tid || s.recordId === ('ctgov:' + tid); }));
         var cls = tr.tier === '优先核对' ? 'green' : (tr.tier === '暂不匹配' ? 'rose' : 'yellow');
-        html += '<div class="trial-card"><div class="card-head"><div><h3><a href="https://clinicaltrials.gov/study/' + self.esc(tid) + '" target="_blank" rel="noopener">' + self.esc(tid) + '</a> · ' + self.esc(tr.title) + '</h3><p>' + self.esc(tr.phase) + ' · ' + self.esc(tr.status) + (tr.has_china_site ? ' · 含中国中心' : '') + '</p></div>';
-        html += '<span class="tier-badge ' + cls + '">' + self.esc(tr.tier) + ' · ' + self.esc(tr.band) + '</span></div>';
-        html += '<div class="trial-ev">' + (tr.items || []).map(function (it) {
+        var scoreBlock = tr.pct != null
+          ? '<div class="score"><b>' + tr.pct + '%</b><small>登记字段符合度</small></div>'
+          : '<div class="score score-none"><b>信息不足待补</b><small>可对照 &lt;2 不给百分数</small></div>';
+        var sortedItems = (tr.items || []).slice().sort(function (a, b) {
+          var w = function (s) { return s === '✕' ? 0 : (s === '?' ? 1 : 2); };
+          return w(a.state) - w(b.state);
+        });
+        html += '<div class="trial-card with-score">' + scoreBlock + '<div class="trial-info">';
+        html += '<div class="card-head"><div><h3><a href="https://clinicaltrials.gov/study/' + self.esc(tid) + '" target="_blank" rel="noopener">' + self.esc(tid) + '</a> · ' + self.esc(tr.title) + '</h3><p>' + self.esc(tr.phase) + ' · ' + self.esc(tr.status) + (tr.has_china_site ? ' · 含中国中心' : '') + '</p></div>';
+        html += '<span class="tier-badge ' + cls + '">' + self.esc(tr.tier) + ' · ' + self.esc(tr.band) + (tr.pct != null ? ' · 符合度 ' + tr.pct + '%' : '') + '</span></div>';
+        html += '<div class="denom">固定行：<b>' + (tr.matchedCount != null ? tr.matchedCount : 0) + ' / ' + (tr.comparedCount != null ? tr.comparedCount : 0) + ' 项对得上</b> · ' + (tr.unknownCount != null ? tr.unknownCount : 0) + ' 项待确认（待确认按 0 计，不进分母）</div>';
+        html += '<div class="trial-ev">' + sortedItems.map(function (it) {
           return '<div class="trial-ev-row"><span>' + self.esc(it.state) + '</span><div><b>' + self.esc(it.label) + '</b>：' + self.esc(it.got) + '</div></div>';
         }).join('') + '</div>';
         html += '<div class="actions" style="justify-content:space-between;margin-top:12px;"><span class="small-note" style="margin-top:0;">' + self.esc(tr.disclaimer || tr.honestyNote) + '</span>';
-        html += '<button type="button" class="' + (isSaved ? 'primary' : 'soft') + '" data-action="toggle-save-trial" data-id="' + self.esc(tid) + '" data-tier="' + self.esc(tr.band) + '">' + (isSaved ? '✓ 已收藏' : '＋ 收藏到本地') + '</button></div></div>';
+        html += '<button type="button" class="' + (isSaved ? 'primary' : 'soft') + '" data-action="toggle-save-trial" data-id="' + self.esc(tid) + '" data-tier="' + self.esc(tr.band) + '">' + (isSaved ? '✓ 已收藏' : '＋ 收藏到本地') + '</button></div></div></div>';
       });
       return html;
     },
