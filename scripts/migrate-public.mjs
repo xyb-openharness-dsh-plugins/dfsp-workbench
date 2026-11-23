@@ -54,15 +54,26 @@ const BOOT_BLOCK = `
   }).then(function (b) {
     if (!b || !Array.isArray(b.profiles) || !b.profiles.length || b.TODAY == null) throw new Error('bootstrap 形状不符')
     window.DEMO_DATA.TODAY = b.TODAY
-    window.DEMO_DATA.profiles = b.profiles
-    var app = window.DFSP_APP;
+    if (Array.isArray(b.metricDefs) && b.metricDefs.length) window.DEMO_DATA.metricDefs = b.metricDefs
+    window.DEMO_DATA.profiles = b.profiles.map(function (pr) {
+      return Object.assign({}, pr, { is_demo: pr.isDemo ? 1 : 0 })
+    })
+    window.DFSP_API_BASE = apiBase
+    var app = window.DFSP_APP
     if (app && app.render) {
       app.state.profileId = b.profiles[0].id
-      app.state.page = 'dash'
       app.state.flipped = {}
       app.render()
     }
-    window.DFSP_API_BASE = apiBase;
+    fetch(apiBase + '/api/root').then(function (r) { return r.ok ? r.json() : null }).then(function (info) {
+      if (info && (info.dataRoot || info.dir || info.root) && window.DFSP_APP) {
+        window.DFSP_APP.state.dataRoot = info.dataRoot || info.dir || info.root
+        window.DFSP_APP.updateHeader()
+      }
+    }).catch(function () {})
+    fetch(apiBase + '/api/mineru/status').then(function (r) { return r.ok ? r.json() : null }).then(function (ms) {
+      if (ms && window.DFSP_APP) window.DFSP_APP.state.mineruStatus = ms
+    }).catch(function () {})
     console.info('[workbench] 已切换到本机数据库数据（' + b.profiles.length + ' 个档案）')
   }).catch(function (e) {
     console.warn('[workbench] bootstrap 不可用，继续使用演示数据：', String(e && e.message || e))

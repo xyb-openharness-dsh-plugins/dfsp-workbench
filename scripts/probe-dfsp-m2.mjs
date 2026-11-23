@@ -174,13 +174,23 @@ async function main() {
     });
     t('CARD_FLIP_INTERACTION', '3D 翻转交互成功翻至背面并展现历史明细', hasFlipped);
 
-    // 5. 切换到 chart 页，断言「先证非空，再比不变」及离散自评点不连线
+    // 5. 先验证档案 A（单点不连线），再切换档案 B 断言「先证非空，再比不变」及离散自评点不连线
     await page.evaluate(() => {
       location.hash = '#chart';
+      window.DFSP_APP.state.profileId = 'demo_a_lu';
       window.DFSP_APP.state.page = 'chart';
       window.DFSP_APP.render();
     });
     await page.waitForFunction(() => document.querySelector('#svg-chart-box svg'), { timeout: 3000 });
+    const singlePtPaths = await page.evaluate(() => document.querySelectorAll('#svg-chart-box svg path.line').length);
+    t('SINGLE_PT_NO_LINE', '档案 A 全单点化验仅画节点不连线（path.line = 0）', singlePtPaths === 0, { singlePtPaths });
+
+    await page.evaluate(() => {
+      window.DFSP_APP.state.profileId = 'demo_b_xu';
+      window.DFSP_APP.state.page = 'chart';
+      window.DFSP_APP.render();
+    });
+    await page.waitForFunction(() => document.querySelector('#svg-chart-box svg path'), { timeout: 3000 });
 
     const beforeD = await page.evaluate(() => {
       const p = document.querySelector('#svg-chart-box svg path');
@@ -261,15 +271,27 @@ async function main() {
     const newProfile = await page.evaluate(() => window.DFSP_APP.getCurrentProfile());
     t('PATIENT_CREATE_NON_DEMO', '新建档案闭环跑通，真实档案标记 is_demo=0 并成功切换激活', newProfile && newProfile.name === '王新华' && newProfile.is_demo === 0, { newProfile });
 
-    // 8. 私密三出口绝对隔离
+    // 8. 私密三出口绝对隔离（切回 demo_a_lu 核对真实 SQLite 私密文本在三出口不可见、专属页可见）
+    await page.evaluate(() => {
+      window.DFSP_APP.state.profileId = 'demo_a_lu';
+      window.DFSP_APP.state.page = 'dash';
+      window.DFSP_APP.render();
+    });
+    const dashText = await page.evaluate(() => document.getElementById('main').innerText);
     await page.evaluate(() => {
       location.hash = '#export';
       window.DFSP_APP.state.page = 'export';
       window.DFSP_APP.render();
     });
     const exportText = await page.evaluate(() => document.getElementById('main').innerText);
-    const exportStripped = exportText.includes('私密过滤声明') && !exportText.includes('担心翻身拉裂创口');
-    t('PRIVACY_THREE_EXITS', '脱敏导出视图绝对剥离 is_private=1 私密记录', exportStripped);
+    await page.evaluate(() => {
+      window.DFSP_APP.state.page = 'feelings';
+      window.DFSP_APP.render();
+    });
+    const feelingsText = await page.evaluate(() => document.getElementById('main').innerText);
+    const needle = '翻身牵扯有点痛';
+    const exportStripped = exportText.includes('私密过滤声明') && !dashText.includes(needle) && !exportText.includes(needle) && feelingsText.includes(needle);
+    t('PRIVACY_THREE_EXITS', '脱敏导出与看板绝对剥离 is_private=1 私密记录（专属日记页可见）', exportStripped, { dashHas: dashText.includes(needle), exportHas: exportText.includes(needle), feelingsHas: feelingsText.includes(needle) });
 
     console.log('\n--- 探针断言汇总 ---');
     const failed = results.filter((r) => !r.pass);

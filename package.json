@@ -1,6 +1,6 @@
 {
   "name": "@xyb-community/dfsp-workbench",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "隆突性皮肤纤维肉瘤（DFSP · NCCN #48 / 罕见病 #22）患者与照护者的本机病程资料工作台：假包膜与指状深层浸润切缘闭环、COL1A1-PDGFB 融合基因与伊马替尼靶向记录、FS-DFSP 恶性变转化监测、局部软组织超声/MRI 与胸部 CT 随访。",
   "private": true,
   "type": "module",

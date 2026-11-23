@@ -200,6 +200,50 @@ export class Workbench {
         (log_id, profile_key, recorded_on, recorded_score, induration_noted, pain_level_nrs, is_private)
         VALUES (?,?,?,?,?,?,?)`)
         .run(uid, cleanKey, P.date || P.recordedOn || today, Number(P.score ?? P.recordedScore ?? 0), P.induration ? 1 : 0, Number(P.painNrs ?? 0), priv);
+    } else if (kind === 'repair') {
+      this.db.prepare(`INSERT INTO defect_repairs
+        (repair_id, profile_key, surgery_date, repair_type, graft_or_flap_type, healing_assessment, hospital_name)
+        VALUES (?,?,?,?,?,?,?)`)
+        .run(uid, cleanKey, P.surgeryDate || today, P.repairType || '局部皮瓣', P.graftOrFlapType ?? '', P.healingAssessment ?? '愈合中', P.hospitalName ?? '');
+    } else if (kind === 'imatinib') {
+      this.db.prepare(`INSERT INTO imatinib_therapies
+        (therapy_id, profile_key, daily_dose_mg, started_on, ended_on, interruption_reason, adherence_status, prescriber, notes)
+        VALUES (?,?,?,?,?,?,?,?,?)`)
+        .run(uid, cleanKey, Number(P.dailyDoseMg ?? 400), P.startedOn || today, P.endedOn ?? null, P.interruptionReason ?? null, P.adherenceStatus ?? '规律口服', P.prescriber ?? '', P.notes ?? '');
+    } else if (kind === 'imaging') {
+      this.db.prepare(`INSERT INTO local_imaging_logs
+        (imaging_id, profile_key, imaging_date, modality_type, examination_site, recurrence_suspected, report_text, hospital_name)
+        VALUES (?,?,?,?,?,?,?,?)`)
+        .run(uid, cleanKey, P.imagingDate || today, P.modalityType || '局部高频超声', P.examinationSite || '原切口周边', P.recurrenceSuspected ? 1 : 0, P.reportText ?? '', P.hospitalName ?? '');
+    } else if (kind === 'chest_ct') {
+      this.db.prepare(`INSERT INTO chest_ct_screenings
+        (scan_id, profile_key, scan_date, nodule_count_detected, largest_nodule_mm, metastasis_suspected, report_text, hospital_name)
+        VALUES (?,?,?,?,?,?,?,?)`)
+        .run(uid, cleanKey, P.scanDate || today, P.noduleCountDetected != null ? Number(P.noduleCountDetected) : 0, P.largestNoduleMm != null ? Number(P.largestNoduleMm) : null, P.metastasisSuspected ? 1 : 0, P.reportText ?? '', P.hospitalName ?? '');
+    } else if (kind === 'q' || kind === 'visit_prep') {
+      if (!P.questionText && !P.question) throw new Error('待问问题内容为必填项');
+      this.db.prepare(`INSERT INTO visit_prep_items
+        (item_id, profile_key, category, question_text, source_ref, is_selected, is_answered, is_private)
+        VALUES (?,?,?,?,?,?,?,?)`)
+        .run(uid, cleanKey, P.category || '就诊沟通', P.questionText || P.question, P.sourceRef || '患者自备', 1, 0, priv);
+    } else if (kind === 'report') {
+      if (!P.title) throw new Error('报告标题为必填项');
+      this.db.prepare(`INSERT INTO reports
+        (report_id, profile_key, report_date, report_kind, title, key_findings, hospital, doc_id, is_private)
+        VALUES (?,?,?,?,?,?,?,?,?)`)
+        .run(uid, cleanKey, P.date || P.reportDate || today, P.reportKind || '病理与影像报告', P.title, P.keyFindings ?? '', P.hospital ?? '', P.docId ?? null, priv);
+    } else if (kind === 'meds') {
+      if (!P.drugName && !P.name) throw new Error('药物名称为必填项');
+      this.db.prepare(`INSERT INTO meds
+        (med_id, profile_key, drug_name, dosage, frequency, started_on, ended_on, reason_text)
+        VALUES (?,?,?,?,?,?,?,?)`)
+        .run(uid, cleanKey, P.drugName || P.name, P.dosage ?? '', P.frequency ?? '', P.startedOn || today, P.endedOn ?? null, P.reasonText ?? '');
+    } else if (kind === 'trial_save') {
+      if (!P.recordId) throw new Error('试验编号为必填项');
+      this.db.prepare(`INSERT INTO trials_matches
+        (match_id, profile_key, record_id, rank_tier, match_ratio_pct, compared_count, criteria_notes, saved_status)
+        VALUES (?,?,?,?,?,?,?,1)`)
+        .run(uid, cleanKey, P.recordId, P.rankTier || '可讨论', P.matchRatioPct != null ? Number(P.matchRatioPct) : null, Number(P.comparedCount ?? 4), P.criteriaNotes || '用户主动收藏试验');
     } else {
       throw new Error('不支持的记录类型：' + kind);
     }

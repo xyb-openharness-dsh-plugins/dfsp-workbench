@@ -151,3 +151,22 @@ test('record-write: 非法参数与不存在的档案必须抛错拒绝', () => 
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('record-write: addRecord 支持 repair / imatinib / imaging / chest_ct / q / report / meds / trial_save', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'dfsp-write-test-'));
+  const wb = new Workbench({ root: dir, seedDemo: true });
+  try {
+    wb.open();
+    assert.equal(wb.addRecord({ kind: 'repair', profileKey: 'demo_a_lu', payload: { repairType: '旋转皮瓣' } }).ok, true);
+    assert.equal(wb.addRecord({ kind: 'imatinib', profileKey: 'demo_b_xu', payload: { dailyDoseMg: 400 } }).ok, true);
+    assert.equal(wb.addRecord({ kind: 'imaging', profileKey: 'demo_a_lu', payload: { reportText: '超声无复发征象' } }).ok, true);
+    assert.equal(wb.addRecord({ kind: 'chest_ct', profileKey: 'demo_a_lu', payload: { reportText: '两肺野清晰' } }).ok, true);
+    assert.equal(wb.addRecord({ kind: 'q', profileKey: 'demo_a_lu', payload: { questionText: '何时拆线？' } }).ok, true);
+    assert.equal(wb.addRecord({ kind: 'report', profileKey: 'demo_a_lu', payload: { title: '门诊复查超声报告' } }).ok, true);
+    assert.equal(wb.addRecord({ kind: 'meds', profileKey: 'demo_a_lu', payload: { drugName: '多磺酸粘多糖乳膏' } }).ok, true);
+    assert.equal(wb.addRecord({ kind: 'trial_save', profileKey: 'demo_a_lu', payload: { recordId: 'NCT04996004', rankTier: '可讨论' } }).ok, true);
+  } finally {
+    wb.close();
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

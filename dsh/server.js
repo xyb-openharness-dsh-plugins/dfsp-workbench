@@ -121,14 +121,15 @@ export function createHandler({ apiBase = '', publicDir, services }) {
       }
     }
 
-    if (pathname === apiPrefix + '/trials' && services.trialMatch) {
+    if ((pathname === apiPrefix + '/trials' || pathname === apiPrefix + '/trials/match') && services.trialMatch) {
       if (req.method !== 'GET') return sendJson(res, 405, { error: 'Method not allowed' });
       try {
-        const q = urlObj.searchParams.get('keyword') || '';
+        const q = urlObj.searchParams.get('keyword') || urlObj.searchParams.get('q') || '';
         const status = urlObj.searchParams.get('status') || 'all';
-        const chinaOnly = urlObj.searchParams.get('chinaOnly') === '1';
+        const chinaOnly = urlObj.searchParams.get('chinaOnly') === '1' || urlObj.searchParams.get('chinaOnly') === 'true';
         const studyType = urlObj.searchParams.get('studyType') || 'all';
-        return sendJson(res, 200, services.trialMatch(q, { status, chinaOnly, studyType }));
+        const limit = Number(urlObj.searchParams.get('limit') || 44);
+        return sendJson(res, 200, services.trialMatch(q, { status, chinaOnly, studyType, limit }));
       } catch (error) {
         return sendJson(res, 500, { error: 'trials failed', detail: String(error.message || error) });
       }
@@ -136,12 +137,17 @@ export function createHandler({ apiBase = '', publicDir, services }) {
 
     if ((pathname === apiPrefix + '/root' || pathname === apiBase + '/root' || pathname === apiPrefix + '/data-root' || pathname === apiBase + '/data-root') && services.dataRoot) {
       try {
-        if (req.method === 'GET') return sendJson(res, 200, { dir: services.dataRoot() });
+        if (req.method === 'GET') {
+          const cur = services.dataRoot();
+          return sendJson(res, 200, { ok: true, dir: cur, dataRoot: cur, root: cur });
+        }
         if (req.method !== 'POST') return sendJson(res, 405, { error: 'Method not allowed' });
         const body = await readJsonBody(req);
-        const verdict = checkDataDir(body && body.dir);
-        if (!verdict.ok) return sendJson(res, 400, { error: verdict.reason, dir: services.dataRoot() });
-        return sendJson(res, 200, { dir: services.setDataRoot(body.dir) });
+        const target = body && (body.dir || body.dataRoot || body.root);
+        const verdict = checkDataDir(target);
+        if (!verdict.ok) return sendJson(res, 400, { error: verdict.reason, reason: verdict.reason, dir: services.dataRoot() });
+        const applied = services.setDataRoot(target);
+        return sendJson(res, 200, { ok: true, dir: applied, dataRoot: applied, root: applied });
       } catch (error) {
         return sendJson(res, 400, { error: 'root 切换失败', detail: String(error.message || error), dir: services.dataRoot && services.dataRoot() });
       }
@@ -171,7 +177,7 @@ export function createHandler({ apiBase = '', publicDir, services }) {
         return sendJson(res, 200, services.mineruExtractLocal(body));
       } catch (e) { return sendJson(res, 400, { error: String(e.message || e) }); }
     }
-    if (pathname === apiPrefix + '/mineru/cloud' && services.mineruCloudExtract) {
+    if ((pathname === apiPrefix + '/mineru/cloud' || pathname === apiPrefix + '/mineru/cloud-extract') && services.mineruCloudExtract) {
       if (req.method !== 'POST') return sendJson(res, 405, { error: 'Method not allowed' });
       try {
         const body = await readJsonBody(req, 32 * 1024 * 1024);
