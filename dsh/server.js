@@ -106,10 +106,12 @@ export function createHandler({ apiBase = '', publicDir, services }) {
     const pathname = urlObj.pathname;
 
     const apiPrefix = apiBase === '' ? '/api' : apiBase + '/api';
-    if (pathname === apiPrefix + '/bootstrap' || pathname === apiPrefix + '/health') {
+    const isHealth = pathname === apiPrefix + '/health' || pathname === apiBase + '/health' || pathname === '/api/health';
+    const isBootstrap = pathname === apiPrefix + '/bootstrap' || pathname === apiBase + '/bootstrap';
+    if (isBootstrap || isHealth) {
       if (req.method !== 'GET') return sendJson(res, 405, { error: 'Method not allowed' });
       try {
-        if (pathname.endsWith('/health')) {
+        if (isHealth) {
           return sendJson(res, 200, { ok: true, version: services.version, apiVersion: 'v1', capabilities: services.capabilities });
         }
         const exit = urlObj.searchParams.get('exit') || 'full';
@@ -132,7 +134,7 @@ export function createHandler({ apiBase = '', publicDir, services }) {
       }
     }
 
-    if (pathname === apiPrefix + '/root' && services.dataRoot) {
+    if ((pathname === apiPrefix + '/root' || pathname === apiBase + '/root' || pathname === apiPrefix + '/data-root' || pathname === apiBase + '/data-root') && services.dataRoot) {
       try {
         if (req.method === 'GET') return sendJson(res, 200, { dir: services.dataRoot() });
         if (req.method !== 'POST') return sendJson(res, 405, { error: 'Method not allowed' });
