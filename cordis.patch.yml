@@ -1,0 +1,5 @@
+- insert:
+    - id: dfsp-main
+      name: "@xyb-community/dfsp-workbench"
+      config:
+        root: !!js dshHomePath('dfsp')

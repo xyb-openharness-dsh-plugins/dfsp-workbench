@@ -1,0 +1,1236 @@
+{
+  "meta": {
+    "disease": "隆突性皮肤纤维肉瘤 (Dermatofibrosarcoma Protuberans)",
+    "snapshotDate": "2026-11-23",
+    "retrievedAt": "2026-11-23T05:00:47.670Z",
+    "source": "ClinicalTrials.gov API v2",
+    "totalCount": 44
+  },
+  "studies": [
+    {
+      "nctId": "NCT04996004",
+      "briefTitle": "A Study to Learn About the Study Medicine (Called Ontorpacept or TTI-621) Given Alone and in Combination With Doxorubicin in People With Leiomyosarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Pfizer",
+      "status": "TERMINATED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Leiomyosarcoma"
+      ],
+      "interventions": [
+        "Ontorpacept (TTI-621)",
+        "Doxorubicin"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT04996004"
+    },
+    {
+      "nctId": "NCT04332874",
+      "briefTitle": "A Study of Pembrolizumab Plus Local Chemotherapy Using Isolated Limb Infusion (ILI) for Patients With Sarcoma in the Arm or Leg",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Memorial Sloan Kettering Cancer Center",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "conditions": [
+        "Sarcoma",
+        "Myxofibrosarcoma",
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Alveolar Soft Part Sarcoma"
+      ],
+      "interventions": [
+        "Isolated Limb Infusion",
+        "Pembrolizumab",
+        "infusion of melphalan and dactinomycin"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT04332874"
+    },
+    {
+      "nctId": "NCT04906876",
+      "briefTitle": "A Phase 2 Study of 9-ING-41Combined With Chemotherapy in Adolescents and Adults With Advanced Sarcomas",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Brown University",
+      "status": "WITHDRAWN",
+      "phase": "PHASE2",
+      "conditions": [
+        "Sarcoma",
+        "Soft Tissue Sarcoma",
+        "Metastatic Sarcoma",
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Myxofibrosarcoma",
+        "Leiomyosarcoma",
+        "Liposarcoma",
+        "Angiosarcoma",
+        "Synovial Sarcoma",
+        "Rhabdomyosarcoma",
+        "Spindle Cell Sarcoma",
+        "High Grade Sarcoma",
+        "Bone Sarcoma"
+      ],
+      "interventions": [
+        "Gemcitabine",
+        "Docetaxel",
+        "9-ING-41"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT04906876"
+    },
+    {
+      "nctId": "NCT00740597",
+      "briefTitle": "Intensity-Modulated Radiation Therapy in Treating Patients Undergoing Surgery for Stage IB, Stage II, or Stage III Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "City of Hope Medical Center",
+      "status": "TERMINATED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Sarcoma"
+      ],
+      "interventions": [
+        "gene expression analysis",
+        "polymerase chain reaction",
+        "western blotting",
+        "neoadjuvant therapy",
+        "therapeutic conventional surgery",
+        "intensity-modulated radiation therapy"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00740597"
+    },
+    {
+      "nctId": "NCT07646080",
+      "briefTitle": "Exploratory Study on Toripalimab and Anlotinib Combined With Standard Chemotherapy for Refractory Dermatofibrosarcoma Protuberans",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Yanjie Zhang, MD",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "PHASE2",
+      "conditions": [
+        "Dermatofibrosarcoma Protuberans (DFSP)"
+      ],
+      "interventions": [
+        "Toripalimab",
+        "Anlotinib",
+        "Standard Chemotherapy"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT07646080"
+    },
+    {
+      "nctId": "NCT06526897",
+      "briefTitle": "Evaluation of Chest CT Versus Chest X-Ray for Lung Surveillance After Curative-Intent Resection of High-Risk Truncal-Extremity Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "ECOG-ACRIN Cancer Research Group",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "NA",
+      "conditions": [
+        "Adult Pleomorphic Rhabdomyosarcoma",
+        "AJCC Grade 2 Sarcoma",
+        "AJCC Grade 3 Sarcoma",
+        "Alveolar Soft Part Sarcoma",
+        "Angiosarcoma",
+        "Clear Cell Sarcoma of Soft Tissue",
+        "Dedifferentiated Liposarcoma",
+        "Extraskeletal Ewing Sarcoma",
+        "Extraskeletal Myxoid Chondrosarcoma",
+        "Fibrosarcoma",
+        "Fibrosarcomatous Dermatofibrosarcoma Protuberans",
+        "Leiomyosarcoma",
+        "Malignant Peripheral Nerve Sheath Tumor",
+        "Myxofibrosarcoma",
+        "Pleomorphic Liposarcoma",
+        "Round Cell Sarcoma With EWSR1-non-ETS Fusion",
+        "Sarcoma",
+        "Soft Tissue Sarcoma",
+        "Soft Tissue Sarcoma of the Trunk and Extremities",
+        "Spindle Cell Sarcoma",
+        "Stage III Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+        "Synovial Sarcoma",
+        "Undifferentiated Pleomorphic Sarcoma"
+      ],
+      "interventions": [
+        "Biopsy",
+        "Chest Computed Tomography",
+        "Chest Radiography",
+        "Quality-of-Life Assessment",
+        "Questionnaire Administration"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT06526897"
+    },
+    {
+      "nctId": "NCT00173355",
+      "briefTitle": "Clinical Outcome of Pediatric Dermatofibrosarcoma Protuberans",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "National Taiwan University Hospital",
+      "status": "UNKNOWN",
+      "phase": "",
+      "conditions": [
+        "Soft Tissue Neoplasms"
+      ],
+      "interventions": [],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00173355"
+    },
+    {
+      "nctId": "NCT00334854",
+      "briefTitle": "Ifosfamide and Doxorubicin, Radiation Therapy, and/or Surgery in Treating Young Patients With Localized Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "European Paediatric Soft Tissue Sarcoma Study Group",
+      "status": "UNKNOWN",
+      "phase": "PHASE3",
+      "conditions": [
+        "Childhood Malignant Fibrous Histiocytoma of Bone",
+        "Sarcoma"
+      ],
+      "interventions": [
+        "doxorubicin hydrochloride",
+        "ifosfamide",
+        "adjuvant therapy",
+        "conventional surgery",
+        "neoadjuvant therapy",
+        "radiation therapy"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00334854"
+    },
+    {
+      "nctId": "NCT01653028",
+      "briefTitle": "Alisertib in Treating Patients With Advanced or Metastatic Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Myxofibrosarcoma",
+        "Recurrent Adult Soft Tissue Sarcoma",
+        "Recurrent Leiomyosarcoma",
+        "Recurrent Liposarcoma",
+        "Recurrent Malignant Peripheral Nerve Sheath Tumor",
+        "Recurrent Undifferentiated Pleomorphic Sarcoma",
+        "Stage III Soft Tissue Sarcoma AJCC v7",
+        "Stage IV Soft Tissue Sarcoma AJCC v7"
+      ],
+      "interventions": [
+        "Alisertib",
+        "Laboratory Biomarker Analysis"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT01653028"
+    },
+    {
+      "nctId": "NCT03009201",
+      "briefTitle": "Ribociclib and Doxorubicin in Treating Patients With Metastatic or Advanced Soft Tissue Sarcomas That Cannot Be Removed by Surgery",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "OHSU Knight Cancer Institute",
+      "status": "COMPLETED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Advanced Soft Tissue Sarcoma",
+        "Locally Advanced Angiosarcoma",
+        "Locally Advanced Leiomyosarcoma",
+        "Locally Advanced Liposarcoma",
+        "Locally Advanced Malignant Peripheral Nerve Sheath Tumor",
+        "Locally Advanced Myxofibrosarcoma",
+        "Locally Advanced Undifferentiated Pleomorphic Sarcoma",
+        "Metastatic Angiosarcoma",
+        "Metastatic Epithelioid Sarcoma",
+        "Metastatic Fibrosarcoma",
+        "Metastatic Liposarcoma",
+        "Metastatic Malignant Peripheral Nerve Sheath Tumor",
+        "Metastatic Myxofibrosarcoma",
+        "Metastatic Soft Tissue Sarcoma",
+        "Metastatic Synovial Sarcoma",
+        "Metastatic Undifferentiated Pleomorphic Sarcoma",
+        "Myxofibrosarcoma",
+        "Pleomorphic Rhabdomyosarcoma",
+        "Stage III Soft Tissue Sarcoma AJCC v7",
+        "Stage IV Soft Tissue Sarcoma AJCC v7",
+        "Undifferentiated (Embryonal) Sarcoma",
+        "Unresectable Leiomyosarcoma",
+        "Unresectable Liposarcoma",
+        "Unresectable Malignant Peripheral Nerve Sheath Tumor",
+        "Unresectable Soft Tissue Sarcoma",
+        "Unresectable Synovial Sarcoma",
+        "Unresectable Undifferentiated Pleomorphic Sarcoma"
+      ],
+      "interventions": [
+        "Doxorubicin Hydrochloride",
+        "Laboratory Biomarker Analysis",
+        "Pharmacological Study",
+        "Ribociclib"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT03009201"
+    },
+    {
+      "nctId": "NCT02180867",
+      "briefTitle": "Radiation Therapy With or Without Combination Chemotherapy or Pazopanib Before Surgery in Treating Patients With Newly Diagnosed Non-rhabdomyosarcoma Soft Tissue Sarcomas That Can Be Removed by Surgery",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "COMPLETED",
+      "phase": "PHASE2/PHASE3",
+      "conditions": [
+        "Alveolar Soft Part Sarcoma",
+        "Angiomatoid Fibrous Histiocytoma",
+        "Atypical Fibroxanthoma",
+        "Clear Cell Sarcoma of Soft Tissue",
+        "Epithelioid Malignant Peripheral Nerve Sheath Tumor",
+        "Epithelioid Sarcoma",
+        "Extraskeletal Myxoid Chondrosarcoma",
+        "Extraskeletal Osteosarcoma",
+        "Fibrohistiocytic Neoplasm",
+        "Fibrosarcoma",
+        "Inflammatory Myofibroblastic Tumor",
+        "Intimal Sarcoma",
+        "Leiomyosarcoma",
+        "Liposarcoma",
+        "Liver Embryonal Sarcoma",
+        "Low Grade Fibromyxoid Sarcoma",
+        "Low Grade Myofibroblastic Sarcoma",
+        "Malignant Peripheral Nerve Sheath Tumor",
+        "Malignant Skin Granular Cell Tumor",
+        "Malignant Triton Tumor",
+        "Mesenchymal Chondrosarcoma",
+        "Myxofibrosarcoma",
+        "Myxoid Chondrosarcoma",
+        "Myxoinflammatory Fibroblastic Sarcoma",
+        "Nerve Sheath Neoplasm",
+        "PEComa",
+        "Pericytic Neoplasm",
+        "Plexiform Fibrohistiocytic Tumor",
+        "Sclerosing Epithelioid Fibrosarcoma",
+        "Skin Glomus Tumor",
+        "Stage IB Soft Tissue Sarcoma AJCC v7",
+        "Stage IIB Soft Tissue Sarcoma AJCC v7",
+        "Stage III Soft Tissue Sarcoma AJCC v7",
+        "Stage IV Soft Tissue Sarcoma AJCC v7",
+        "Synovial Sarcoma",
+        "Undifferentiated High Grade Pleomorphic Sarcoma of Bone"
+      ],
+      "interventions": [
+        "Doxorubicin",
+        "Doxorubicin Hydrochloride",
+        "Ifosfamide",
+        "Pazopanib",
+        "Pazopanib Hydrochloride",
+        "Radiation Therapy",
+        "Therapeutic Conventional Surgery"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT02180867"
+    },
+    {
+      "nctId": "NCT00243191",
+      "briefTitle": "Neoadjuvant Imatinib in Dermatofibrosarcoma Protuberans",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Sarcoma Alliance for Research through Collaboration",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Dermatofibrosarcoma Protuberans"
+      ],
+      "interventions": [
+        "imatinib mesylate"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00243191"
+    },
+    {
+      "nctId": "NCT03425279",
+      "briefTitle": "CAB-AXL-ADC Safety and Efficacy Study in Adult and Adolescent Patients With Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "BioAtla, Inc.",
+      "status": "COMPLETED",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Myxofibrosarcoma"
+      ],
+      "interventions": [
+        "CAB-AXL-ADC",
+        "PD-1 inhibitor"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT03425279"
+    },
+    {
+      "nctId": "NCT00154388",
+      "briefTitle": "Phase II Study of Imatinib Mesylate in Patients With Life Threatening Malignant Rare Diseases",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Novartis Pharmaceuticals",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Life Threatening Diseases"
+      ],
+      "interventions": [
+        "Imatinib mesylate"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00154388"
+    },
+    {
+      "nctId": "NCT06239272",
+      "briefTitle": "NRSTS2021, A Risk Adapted Study Evaluating Maintenance Pazopanib, Limited Margin, Dose-Escalated Radiation Therapy and Selinexor in Non-Rhabdomyosarcoma Soft Tissue Sarcoma (NRSTS)",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "St. Jude Children's Research Hospital",
+      "status": "RECRUITING",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Adipocytic Neoplasm",
+        "Liposarcoma",
+        "Atypical Fibroxanthoma",
+        "Angiomatoid Fibrous Histiocytoma",
+        "Fibrosarcoma NOS",
+        "Myxofibrosarcoma",
+        "Angiosarcoma",
+        "Osteosarcoma, Extraskeletal",
+        "Dedifferentiated Liposarcoma",
+        "Myxoid Liposarcoma",
+        "Pleomorphic Liposarcoma",
+        "Myxoid Pleomorphic Liposarcoma",
+        "Low Grade Fibromyxoid Sarcoma",
+        "Sclerosing Epithelioid Fibrosarcoma",
+        "Malignant Tenosynovial Giant Cell Tumor of Soft Tissue",
+        "Epithelioid Hemangioendothelioma",
+        "Glomus Tumor",
+        "Inflammatory Leiomyosarcoma",
+        "Leiomyosarcoma",
+        "Ossifying Fibromyxoid Tumor, Malignant",
+        "Myoepithelioma",
+        "Synovial Sarcoma",
+        "Epithelioid Sarcoma",
+        "Perineurioma, Malignant",
+        "Clear Cell Sarcoma",
+        "Extraskeletal Myxoid Chondrosarcoma",
+        "Granular Cell Tumor, Malignant",
+        "Melanotic Malignant Nerve Sheath Tumor",
+        "Malignant Peripheral Nerve Sheath Tumor",
+        "Perivascular Epithelioid Tumor, Malignant",
+        "Intimal Sarcoma",
+        "Myoepithelial Carcinoma",
+        "Undifferentiated Sarcoma",
+        "Pleomorphic Sarcoma, Undifferentiated",
+        "Round Cell Sarcoma, Undifferentiated",
+        "NTRK-Rearranged Spindle Cell Neoplasm",
+        "Phosphaturic Mesenchymal Tumor, Malignant",
+        "Round Cell Sarcoma",
+        "Well Differentiated Liposarcoma",
+        "Giant Cell Tumor of Soft Parts NOS",
+        "Low Grade Myofibroblastic Sarcoma",
+        "Dermatofibrosarcoma Protuberans, Fibrosarcomatous"
+      ],
+      "interventions": [
+        "Surgical resection",
+        "Proton beam radiation therapy",
+        "Pazopanib",
+        "Ifosfamide",
+        "Doxorubicin",
+        "Selinexor"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT06239272"
+    },
+    {
+      "nctId": "NCT07944105",
+      "briefTitle": "SPARK UPS/MFS: Study Of BET Inhibition With ZEN003694 To Potentiate Anti-Tumor Responses With Radiotherapy To Kickstart Abscopal Effect In Metastatic Undifferentiated Pleomorphic Sarcoma (UPS) And Myxofibrosarcoma (MFS).",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "M.D. Anderson Cancer Center",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Myxofibrosarcoma"
+      ],
+      "interventions": [
+        "ZEN003694",
+        "Radiation Therapy"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT07944105"
+    },
+    {
+      "nctId": "NCT00474994",
+      "briefTitle": "Sunitinib in Treating Patients With Metastatic, Locally Advanced, or Locally Recurrent Sarcomas",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Memorial Sloan Kettering Cancer Center",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Adult Malignant Fibrous Histiocytoma of Bone",
+        "Desmoid Tumor",
+        "Endometrial Cancer",
+        "Ovarian Cancer",
+        "Sarcoma",
+        "Small Intestine Cancer"
+      ],
+      "interventions": [
+        "sunitinib malate"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00474994"
+    },
+    {
+      "nctId": "NCT06789172",
+      "briefTitle": "A Phase 1, First-in-human Study of OKN4395 and Pembrolizumab in Patients With Solid Tumors",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Epkin",
+      "status": "RECRUITING",
+      "phase": "PHASE1",
+      "conditions": [
+        "Solid Tumours",
+        "Sarcoma",
+        "HNSCC",
+        "Non Small Cell Lung Cancer",
+        "NSCLC",
+        "Colorectal Cancer (CRC)",
+        "Myxofibrosarcoma (MFS)",
+        "Solitary Fibrous Tumors",
+        "Dedifferentiated Liposarcoma",
+        "Undifferentiated Pleomorphic Sarcoma (UPS)",
+        "Leiomyosarcoma",
+        "Leiomyosarcoma (LMS)",
+        "Gastric Cancer (GC)",
+        "Gastric Cancer Adenocarcinoma Metastatic",
+        "Gastric / Gastroesophageal Junction Adenocarcinoma"
+      ],
+      "interventions": [
+        "OKN4395",
+        "Pembrolizumab",
+        "Fasting",
+        "Fed",
+        "H2 Receptor Antagonist"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT06789172"
+    },
+    {
+      "nctId": "NCT00122473",
+      "briefTitle": "Imatinib in Dermatofibrosarcoma Protuberans (DFSP)",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Dermatologic Cooperative Oncology Group",
+      "status": "COMPLETED",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Dermatofibrosarcoma"
+      ],
+      "interventions": [
+        "Imatinib (Glivec)"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00122473"
+    },
+    {
+      "nctId": "NCT06370871",
+      "briefTitle": "Brightline-3: A Study to Find Out Whether Brigimadlin in Combination With Ezabenlimab Helps People With Advanced Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Boehringer Ingelheim",
+      "status": "WITHDRAWN",
+      "phase": "PHASE3",
+      "conditions": [
+        "Advanced Soft Tissue Sarcoma",
+        "Undifferentiated Pleomorphic Sarcoma (UPS)",
+        "Myxofibrosarcoma (MFS)"
+      ],
+      "interventions": [
+        "Brigimadlin",
+        "Ezabenlimab",
+        "Gemcitabine",
+        "Docetaxel"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT06370871"
+    },
+    {
+      "nctId": "NCT04480502",
+      "briefTitle": "ENVASARC: Envafolimab And Envafolimab With Ipilimumab In Patients With Undifferentiated Pleomorphic Sarcoma Or Myxofibrosarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Tracon Pharmaceuticals Inc.",
+      "status": "UNKNOWN",
+      "phase": "PHASE2",
+      "conditions": [
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Myxofibrosarcoma"
+      ],
+      "interventions": [
+        "Envafolimab",
+        "Ipilimumab"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT04480502"
+    },
+    {
+      "nctId": "NCT05711615",
+      "briefTitle": "Testing Low-Dose Common Chemotherapy (Liposomal Doxorubicin) in Combination With an Anti-Cancer Drug, Peposertib, in Advanced Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "RECRUITING",
+      "phase": "PHASE1",
+      "conditions": [
+        "Metastatic Dedifferentiated Liposarcoma",
+        "Metastatic Leiomyosarcoma",
+        "Metastatic Myxofibrosarcoma",
+        "Metastatic Sarcoma",
+        "Metastatic Synovial Sarcoma",
+        "Metastatic Undifferentiated Pleomorphic Sarcoma",
+        "Unresectable Dedifferentiated Liposarcoma",
+        "Unresectable Leiomyosarcoma",
+        "Unresectable Myxofibrosarcoma",
+        "Unresectable Sarcoma",
+        "Unresectable Synovial Sarcoma",
+        "Unresectable Undifferentiated Pleomorphic Sarcoma"
+      ],
+      "interventions": [
+        "Biopsy Procedure",
+        "Biospecimen Collection",
+        "Computed Tomography",
+        "Echocardiography Test",
+        "Magnetic Resonance Imaging",
+        "Multigated Acquisition Scan",
+        "Pegylated Liposomal Doxorubicin Hydrochloride",
+        "Peposertib"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT05711615"
+    },
+    {
+      "nctId": "NCT07169344",
+      "briefTitle": "Hypofractionated, 3-week, Preoperative Proton or X-ray Radiotherapy for Patients With Localized Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Oslo University Hospital",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "conditions": [
+        "Soft Tissue Sarcoma (Excluding GIST)",
+        "Soft Tissue Sarcoma Adult",
+        "Soft Tissue Sarcoma of the Trunk and Extremities",
+        "Synovial Sarcomas",
+        "Leiomyosarcoma",
+        "Undifferentiated Pleomorphic Sarcoma (UPS)",
+        "Myxofibrosarcoma (MFS)",
+        "Liposarcoma",
+        "Pleomorphic Rhabdomyosarcoma"
+      ],
+      "interventions": [
+        "preoperative",
+        "Quality of life",
+        "Functional outcome"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT07169344"
+    },
+    {
+      "nctId": "NCT00084630",
+      "briefTitle": "Imatinib Mesylate in Treating Patients With Locally Recurrent or Metastatic Dermatofibrosarcoma Protuberans",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Adult Fibrosarcoma",
+        "Dermatofibrosarcoma Protuberans",
+        "Recurrent Adult Soft Tissue Sarcoma",
+        "Stage IV Adult Soft Tissue Sarcoma"
+      ],
+      "interventions": [
+        "imatinib mesylate",
+        "laboratory biomarker analysis"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00084630"
+    },
+    {
+      "nctId": "NCT00171912",
+      "briefTitle": "Imatinib Mesylate in Patients With Various Types of Malignancies Involving Activated Tyrosine Kinase Enzymes",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Novartis Pharmaceuticals",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Hypereosinophilic Syndrome",
+        "Systemic Mastocytosis",
+        "Chronic Myelomonocytic Leukemia",
+        "Dermatofibrosarcoma"
+      ],
+      "interventions": [
+        "imatinib mesylate"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00171912"
+    },
+    {
+      "nctId": "NCT04242238",
+      "briefTitle": "Study of DCC-3014 in Combination With Avelumab in Patients With Advanced or Metastatic Sarcomas",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Memorial Sloan Kettering Cancer Center",
+      "status": "COMPLETED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Sarcoma",
+        "Advanced Sarcoma",
+        "High Grade Sarcoma",
+        "Leiomyosarcoma",
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Myxofibrosarcoma",
+        "Dedifferentiated Liposarcoma"
+      ],
+      "interventions": [
+        "DCC-3014",
+        "Avelumab"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT04242238"
+    },
+    {
+      "nctId": "NCT01046487",
+      "briefTitle": "Imatinib Mesylate And Cyclophosphamide In Metronomic Administration: Dose Escalation Study Of Imatinib Mesylate",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Centre Oscar Lambret",
+      "status": "COMPLETED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Cancer"
+      ],
+      "interventions": [
+        "Imatinib mesylate, Cyclophosphamide (Dosing level 1 )",
+        "Imatinib mesylate, Cyclophosphamide (Dosing level 2)",
+        "Imatinib mesylate, Cyclophosphamide (Dosing level 3)",
+        "Blood sampling"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT01046487"
+    },
+    {
+      "nctId": "NCT00085475",
+      "briefTitle": "Imatinib Mesylate in Treating Patients With Locally Advanced or Metastatic Dermatofibrosarcoma Protuberans or Giant Cell Fibroblastoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "European Organisation for Research and Treatment of Cancer - EORTC",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Sarcoma"
+      ],
+      "interventions": [
+        "imatinib mesylate",
+        "conventional surgery"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00085475"
+    },
+    {
+      "nctId": "NCT01962103",
+      "briefTitle": "Study to Find a Safe Dose and Show Early Clinical Activity of Weekly Nab-paclitaxel in Pediatric Patients With Recurrent/ Refractory Solid Tumors",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Celgene",
+      "status": "COMPLETED",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Neuroblastoma",
+        "Rhabdomyosarcoma",
+        "Ewing's Sarcoma",
+        "Ewing's Tumor",
+        "Sarcoma, Ewing's",
+        "Sarcomas, Epitheliod",
+        "Sarcoma, Soft Tissue",
+        "Sarcoma, Spindle Cell",
+        "Melanoma",
+        "Malignant Melanoma",
+        "Clinical Oncology",
+        "Oncology, Medical",
+        "Pediatrics, Osteosarcoma",
+        "Osteogenic Sarcoma",
+        "Osteosarcoma Tumor",
+        "Sarcoma, Osteogenic",
+        "Tumors",
+        "Cancer",
+        "Neoplasia",
+        "Neoplasm",
+        "Histiocytoma",
+        "Fibrosarcoma",
+        "Dermatofibrosarcoma"
+      ],
+      "interventions": [
+        "nab-paclitaxel",
+        "nab-paclitaxel"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT01962103"
+    },
+    {
+      "nctId": "NCT07173972",
+      "briefTitle": "Dose-escalated, Hypofractionated, Definitive Proton Radiotherapy for Patients With Inoperable Soft Tissue Sarcoma.",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Oslo University Hospital",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "conditions": [
+        "Soft Tissue Sarcoma (STS)",
+        "Soft Tissue Sarcoma Adult",
+        "Soft Tissue Sarcoma of the Trunk and Extremities",
+        "Synovial Sarcomas",
+        "Undifferentiated Pleomorphic Sarcoma (UPS)",
+        "Myxofibrosarcoma",
+        "Leiomyosarcoma (LMS)",
+        "Pleomorphic Liposarcoma",
+        "Pleomorphic Rhabdomyosarcoma",
+        "Liposarcoma"
+      ],
+      "interventions": [
+        "Definitive radiotherapy"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT07173972"
+    },
+    {
+      "nctId": "NCT00659360",
+      "briefTitle": "AZD0530 in Treating Patients With Recurrent Locally Advanced or Metastatic Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Adult Fibrosarcoma",
+        "Adult Leiomyosarcoma",
+        "Adult Liposarcoma",
+        "Adult Malignant Fibrous Histiocytoma",
+        "Adult Rhabdomyosarcoma",
+        "Dermatofibrosarcoma Protuberans",
+        "Endometrial Stromal Sarcoma",
+        "Recurrent Adult Soft Tissue Sarcoma",
+        "Recurrent Uterine Sarcoma",
+        "Stage III Adult Soft Tissue Sarcoma",
+        "Stage III Uterine Sarcoma",
+        "Stage IV Adult Soft Tissue Sarcoma",
+        "Stage IV Uterine Sarcoma",
+        "Uterine Carcinosarcoma",
+        "Uterine Leiomyosarcoma"
+      ],
+      "interventions": [
+        "saracatinib"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00659360"
+    },
+    {
+      "nctId": "NCT03651375",
+      "briefTitle": "Hypofractionated Radiotherapy With Sequential Chemotherapy in Marginally Resectable Soft Tissue Sarcomas of Extremities or Trunk Wall",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Maria Sklodowska-Curie National Research Institute of Oncology",
+      "status": "UNKNOWN",
+      "phase": "PHASE2",
+      "conditions": [
+        "Sarcoma",
+        "Fibrosarcoma",
+        "Leiomyosarcoma",
+        "Liposarcoma",
+        "Myosarcoma",
+        "Histiocytic Sarcoma",
+        "Synovial Sarcoma",
+        "Lymphangiosarcoma",
+        "Malignant Peripheral Nerve Sheath Tumors",
+        "Myxofibrosarcoma",
+        "Myxoid Liposarcoma",
+        "Undifferentiated Sarcoma",
+        "Pleomorphic Liposarcoma",
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Dedifferentiated Liposarcoma",
+        "Pleomorphic Rhabdomyosarcoma",
+        "Malignant Triton Tumor"
+      ],
+      "interventions": [
+        "Sequential chemotherapy - 3 courses of AI",
+        "Hypofractionated radiotherapy"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT03651375"
+    },
+    {
+      "nctId": "NCT00346164",
+      "briefTitle": "Observation, Radiation Therapy, Combination Chemotherapy, and/or Surgery in Treating Young Patients With Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Children's Oncology Group",
+      "status": "COMPLETED",
+      "phase": "PHASE3",
+      "conditions": [
+        "Adult Alveolar Soft-part Sarcoma",
+        "Adult Angiosarcoma",
+        "Adult Epithelioid Sarcoma",
+        "Adult Extraskeletal Chondrosarcoma",
+        "Adult Extraskeletal Osteosarcoma",
+        "Adult Fibrosarcoma",
+        "Adult Leiomyosarcoma",
+        "Adult Liposarcoma",
+        "Adult Malignant Fibrous Histiocytoma",
+        "Adult Malignant Hemangiopericytoma",
+        "Adult Malignant Mesenchymoma",
+        "Adult Neurofibrosarcoma",
+        "Adult Synovial Sarcoma",
+        "Childhood Alveolar Soft-part Sarcoma",
+        "Childhood Angiosarcoma",
+        "Childhood Epithelioid Sarcoma",
+        "Childhood Fibrosarcoma",
+        "Childhood Leiomyosarcoma",
+        "Childhood Liposarcoma",
+        "Childhood Malignant Mesenchymoma",
+        "Childhood Neurofibrosarcoma",
+        "Childhood Synovial Sarcoma",
+        "Dermatofibrosarcoma Protuberans",
+        "Metastatic Childhood Soft Tissue Sarcoma",
+        "Nonmetastatic Childhood Soft Tissue Sarcoma",
+        "Stage I Adult Soft Tissue Sarcoma",
+        "Stage II Adult Soft Tissue Sarcoma",
+        "Stage III Adult Soft Tissue Sarcoma",
+        "Stage IV Adult Soft Tissue Sarcoma"
+      ],
+      "interventions": [
+        "doxorubicin hydrochloride",
+        "clinical observation",
+        "therapeutic conventional surgery",
+        "3-dimensional conformal radiation therapy",
+        "ifosfamide"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00346164"
+    },
+    {
+      "nctId": "NCT05116800",
+      "briefTitle": "Phase 2 Study of 9-ING-41 With Chemotherapy in Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Brown University",
+      "status": "WITHDRAWN",
+      "phase": "PHASE2",
+      "conditions": [
+        "Soft Tissue Sarcoma",
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Myxofibrosarcoma",
+        "Leiomyosarcoma",
+        "Liposarcoma",
+        "Angiosarcoma",
+        "Synovial Sarcoma",
+        "Rhabdomyosarcoma",
+        "Spindle Cell Sarcoma",
+        "High Grade Sarcoma",
+        "Bone Sarcoma",
+        "Osteosarcoma",
+        "Ewing Sarcoma of Bone"
+      ],
+      "interventions": [
+        "Gemcitabine",
+        "9-ING-41",
+        "Docetaxel"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT05116800"
+    },
+    {
+      "nctId": "NCT00334984",
+      "briefTitle": "Glutamine in Preventing Oral Mucositis in Patients Receiving Chemotherapy for Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Children's Oncology Group",
+      "status": "WITHDRAWN",
+      "phase": "NA",
+      "conditions": [
+        "Childhood Malignant Fibrous Histiocytoma of Bone",
+        "Sarcoma"
+      ],
+      "interventions": [
+        "glutamine",
+        "chemoprotection",
+        "management of therapy complications",
+        "therapeutic nutritional supplementation"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00334984"
+    },
+    {
+      "nctId": "NCT03381846",
+      "briefTitle": "Treatment of Dermatofibrosarcoma Protuberans in Patients 10 Years and Younger",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Mayo Clinic",
+      "status": "COMPLETED",
+      "phase": "NA",
+      "conditions": [
+        "Dermatofibrosarcoma Protuberans"
+      ],
+      "interventions": [
+        "MOHS micrographic surgery",
+        "Wide local excision"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT03381846"
+    },
+    {
+      "nctId": "NCT02584309",
+      "briefTitle": "Doxorubicin With Upfront Dexrazoxane for the Treatment of Advanced or Metastatic Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Washington University School of Medicine",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Sarcoma, Soft Tissue",
+        "Soft Tissue Sarcoma",
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Leiomyosarcoma",
+        "Liposarcoma",
+        "Synovial Sarcoma",
+        "Myxofibrosarcoma",
+        "Angiosarcoma",
+        "Fibrosarcoma",
+        "Malignant Peripheral Nerve Sheath Tumor",
+        "Epithelioid Sarcoma"
+      ],
+      "interventions": [
+        "Dexrazoxane",
+        "Doxorubicin"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT02584309"
+    },
+    {
+      "nctId": "NCT00720174",
+      "briefTitle": "Cixutumumab and Doxorubicin Hydrochloride in Treating Patients With Unresectable, Locally Advanced, or Metastatic Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "COMPLETED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Adult Angiosarcoma",
+        "Adult Desmoplastic Small Round Cell Tumor",
+        "Adult Epithelioid Sarcoma",
+        "Adult Extraskeletal Myxoid Chondrosarcoma",
+        "Adult Extraskeletal Osteosarcoma",
+        "Adult Fibrosarcoma",
+        "Adult Leiomyosarcoma",
+        "Adult Liposarcoma",
+        "Adult Malignant Mesenchymoma",
+        "Adult Malignant Peripheral Nerve Sheath Tumor",
+        "Adult Rhabdomyosarcoma",
+        "Adult Synovial Sarcoma",
+        "Adult Undifferentiated High Grade Pleomorphic Sarcoma of Bone",
+        "Childhood Angiosarcoma",
+        "Childhood Desmoplastic Small Round Cell Tumor",
+        "Childhood Epithelioid Sarcoma",
+        "Childhood Fibrosarcoma",
+        "Childhood Leiomyosarcoma",
+        "Childhood Liposarcoma",
+        "Childhood Malignant Mesenchymoma",
+        "Childhood Malignant Peripheral Nerve Sheath Tumor",
+        "Childhood Pleomorphic Rhabdomyosarcoma",
+        "Childhood Rhabdomyosarcoma With Mixed Embryonal and Alveolar Features",
+        "Childhood Synovial Sarcoma",
+        "Dermatofibrosarcoma Protuberans",
+        "Malignant Adult Hemangiopericytoma",
+        "Malignant Childhood Hemangiopericytoma",
+        "Metastatic Childhood Soft Tissue Sarcoma",
+        "Previously Treated Childhood Rhabdomyosarcoma",
+        "Recurrent Adult Soft Tissue Sarcoma",
+        "Recurrent Childhood Rhabdomyosarcoma",
+        "Recurrent Childhood Soft Tissue Sarcoma",
+        "Stage III Adult Soft Tissue Sarcoma",
+        "Stage IV Adult Soft Tissue Sarcoma",
+        "Untreated Childhood Rhabdomyosarcoma"
+      ],
+      "interventions": [
+        "Cixutumumab",
+        "Doxorubicin Hydrochloride",
+        "Laboratory Biomarker Analysis"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT00720174"
+    },
+    {
+      "nctId": "NCT01059656",
+      "briefTitle": "Phase II Pazopanib Study in Advanced Dermatofibrosarcomas",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "status": "TERMINATED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Dermatofibrosarcomas of DARIER FERRAND(DFSP)"
+      ],
+      "interventions": [
+        "Pazopanib"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT01059656"
+    },
+    {
+      "nctId": "NCT06610071",
+      "briefTitle": "NIFR Image-guided Surgery for Malignant Soft Tissue Tumor With Low-dose SWIG Technique",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "The Plastic Surgery Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "PHASE1",
+      "conditions": [
+        "Dermatofibrosarcoma Protuberans (DFSP)",
+        "Skin Squamous Cell Carcinoma"
+      ],
+      "interventions": [
+        "ICG administration",
+        "ICG administration",
+        "ICG administration",
+        "ICG administration"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT06610071"
+    },
+    {
+      "nctId": "NCT02310503",
+      "briefTitle": "Spanish Registry of Mohs Surgery",
+      "studyType": "OBSERVATIONAL",
+      "sponsor": "Fundación Academia Española de Dermatología",
+      "status": "COMPLETED",
+      "phase": "",
+      "conditions": [
+        "Skin Neoplasms",
+        "Carcinoma, Basal Cell",
+        "Carcinoma, Squamous Cell",
+        "Dermatofibrosarcoma",
+        "Melanoma",
+        "Histiocytoma, Malignant Fibrous",
+        "Neoplasms, Adnexal and Skin Appendage"
+      ],
+      "interventions": [
+        "Mohs surgery"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT02310503"
+    },
+    {
+      "nctId": "NCT01154452",
+      "briefTitle": "Vismodegib and Gamma-Secretase/Notch Signalling Pathway Inhibitor RO4929097 in Treating Patients With Advanced or Metastatic Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "COMPLETED",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Adult Alveolar Soft Part Sarcoma",
+        "Adult Angiosarcoma",
+        "Adult Desmoplastic Small Round Cell Tumor",
+        "Adult Epithelioid Hemangioendothelioma",
+        "Adult Epithelioid Sarcoma",
+        "Adult Extraskeletal Myxoid Chondrosarcoma",
+        "Adult Extraskeletal Osteosarcoma",
+        "Adult Fibrosarcoma",
+        "Adult Leiomyosarcoma",
+        "Adult Liposarcoma",
+        "Adult Malignant Mesenchymoma",
+        "Adult Malignant Peripheral Nerve Sheath Tumor",
+        "Adult Rhabdomyosarcoma",
+        "Adult Synovial Sarcoma",
+        "Adult Unclassified Pleomorphic Sarcoma",
+        "Chondrosarcoma",
+        "Clear Cell Sarcoma of the Kidney",
+        "Conjunctival Kaposi Sarcoma",
+        "Dermatofibrosarcoma Protuberans",
+        "Gastrointestinal Stromal Tumor",
+        "Metastatic Ewing Sarcoma/Peripheral Primitive Neuroectodermal Tumor",
+        "Metastatic Osteosarcoma",
+        "Ovarian Sarcoma",
+        "Recurrent Adult Soft Tissue Sarcoma",
+        "Recurrent Adult Unclassified Pleomorphic Sarcoma of Bone",
+        "Recurrent Ewing Sarcoma/Peripheral Primitive Neuroectodermal Tumor",
+        "Recurrent Kaposi Sarcoma",
+        "Recurrent Osteosarcoma",
+        "Recurrent Uterine Corpus Sarcoma",
+        "Small Intestine Leiomyosarcoma",
+        "Stage III Adult Soft Tissue Sarcoma",
+        "Stage III Uterine Sarcoma",
+        "Stage IV Adult Soft Tissue Sarcoma",
+        "Stage IV Uterine Sarcoma",
+        "Unclassified Pleomorphic Sarcoma of Bone"
+      ],
+      "interventions": [
+        "Gamma-Secretase Inhibitor RO4929097",
+        "Laboratory Biomarker Analysis",
+        "Pharmacological Study",
+        "Vismodegib"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT01154452"
+    },
+    {
+      "nctId": "NCT02601209",
+      "briefTitle": "Sapanisertib or Pazopanib Hydrochloride in Treating Patients With Locally Advanced or Metastatic Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "National Cancer Institute (NCI)",
+      "status": "TERMINATED",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "High Grade Sarcoma",
+        "Metastatic Leiomyosarcoma",
+        "Metastatic Malignant Peripheral Nerve Sheath Tumor",
+        "Metastatic Synovial Sarcoma",
+        "Metastatic Undifferentiated Pleomorphic Sarcoma",
+        "Metastatic Unresectable Sarcoma",
+        "Myxofibrosarcoma",
+        "Recurrent Leiomyosarcoma",
+        "Recurrent Malignant Peripheral Nerve Sheath Tumor",
+        "Recurrent Synovial Sarcoma",
+        "Recurrent Undifferentiated Pleomorphic Sarcoma",
+        "Stage III Uterine Corpus Leiomyosarcoma AJCC v8",
+        "Stage IIIA Uterine Corpus Leiomyosarcoma AJCC v8",
+        "Stage IIIB Uterine Corpus Leiomyosarcoma AJCC v8",
+        "Stage IIIC Uterine Corpus Leiomyosarcoma AJCC v8",
+        "Stage IV Uterine Corpus Leiomyosarcoma AJCC v8",
+        "Stage IVA Uterine Corpus Leiomyosarcoma AJCC v8",
+        "Stage IVB Uterine Corpus Leiomyosarcoma AJCC v8",
+        "Unresectable Leiomyosarcoma"
+      ],
+      "interventions": [
+        "Pazopanib",
+        "Pazopanib Hydrochloride",
+        "Sapanisertib"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT02601209"
+    },
+    {
+      "nctId": "NCT04420975",
+      "briefTitle": "Nivolumab and BO-112 Before Surgery for the Treatment of Resectable Soft Tissue Sarcoma",
+      "studyType": "INTERVENTIONAL",
+      "sponsor": "Jonsson Comprehensive Cancer Center",
+      "status": "COMPLETED",
+      "phase": "PHASE1",
+      "conditions": [
+        "Leiomyosarcoma",
+        "Malignant Peripheral Nerve Sheath Tumor",
+        "Myxofibrosarcoma",
+        "Pleomorphic Rhabdomyosarcoma",
+        "Resectable Dedifferentiated Liposarcoma",
+        "Resectable Soft Tissue Sarcoma",
+        "Resectable Undifferentiated Pleomorphic Sarcoma",
+        "Soft Tissue Fibrosarcoma",
+        "Spindle Cell Sarcoma",
+        "Stage I Retroperitoneal Sarcoma AJCC (American Joint Committee on Cancer) v8",
+        "Stage I Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+        "Stage IA Retroperitoneal Sarcoma AJCC v8",
+        "Stage IA Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+        "Stage IB Retroperitoneal Sarcoma AJCC v8",
+        "Stage IB Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+        "Stage II Retroperitoneal Sarcoma AJCC v8",
+        "Stage II Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+        "Stage III Retroperitoneal Sarcoma AJCC v8",
+        "Stage III Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+        "Stage IIIA Retroperitoneal Sarcoma AJCC v8",
+        "Stage IIIA Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+        "Stage IIIB Retroperitoneal Sarcoma AJCC v8",
+        "Stage IIIB Soft Tissue Sarcoma of the Trunk and Extremities AJCC v8",
+        "Storiform-Pleomorphic Malignant Fibrous Histiocytoma",
+        "Synovial Sarcoma",
+        "Undifferentiated High Grade Pleomorphic Sarcoma of Bone",
+        "Undifferentiated Pleomorphic Sarcoma",
+        "Undifferentiated Pleomorphic Sarcoma With Osteoclast-Like Giant Cells",
+        "Undifferentiated Pleomorphic Sarcoma, Inflammatory Variant",
+        "Undifferentiated Spindle Cell Sarcoma"
+      ],
+      "interventions": [
+        "Definitive Surgical Resection",
+        "Nanoplexed Poly I:C BO-112",
+        "Nivolumab",
+        "Radiation Therapy"
+      ],
+      "hasChinaSite": false,
+      "url": "https://clinicaltrials.gov/study/NCT04420975"
+    }
+  ]
+}

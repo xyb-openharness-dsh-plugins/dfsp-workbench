@@ -1,0 +1,36 @@
+{
+  "topic": "隆突性皮肤纤维肉瘤 (Dermatofibrosarcoma Protuberans)",
+  "year": "2026",
+  "snapshotDate": "2026-11-23",
+  "retrievedAt": "2026-11-23T05:00:47.670Z",
+  "source": "ClinicalTrials.gov API v2",
+  "tool": "scripts/fetch-dfsp-trials-2026.mjs",
+  "queries": [
+    {
+      "param": "query.cond",
+      "keyword": "dermatofibrosarcoma protuberans",
+      "note": "隆突性皮肤纤维肉瘤 (Dermatofibrosarcoma Protuberans)检索"
+    },
+    {
+      "param": "query.cond",
+      "keyword": "dermatofibrosarcoma",
+      "note": "隆突性皮肤纤维肉瘤 (Dermatofibrosarcoma Protuberans)检索"
+    }
+  ],
+  "recordCount": 44,
+  "dbCount": 44,
+  "sourceStatusRows": 2,
+  "honesty": {
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；试验状态源自登记快照，就诊前须由主治团队核实入排标准",
+    "registryCoverage": "本次快照直接调用 ClinicalTrials.gov API v2；国内中心试验需结合本台登记进一步核验",
+    "mergeRule": "按 NCT 登记号唯一去重合并"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "dff060eae01496835115a07dccffd3adb95ffd75d604611c033bae8ab197de35"
+    },
+    "dfsp_trials_2026.sqlite": {
+      "sha256": "e1fc95442d3acf4d61864b5d7bf4ffb6a3fe943143e6a044a7571ca668a465c2"
+    }
+  }
+}

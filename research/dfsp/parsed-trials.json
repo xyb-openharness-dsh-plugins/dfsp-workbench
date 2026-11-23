@@ -1,0 +1,442 @@
+[
+  {
+    "trial_id": "NCT04996004",
+    "title": "A Study to Learn About the Study Medicine (Called Ontorpacept or TTI-621) Given Alone and in Combination With Doxorubicin in People With Leiomyosarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT04332874",
+    "title": "A Study of Pembrolizumab Plus Local Chemotherapy Using Isolated Limb Infusion (ILI) for Patients With Sarcoma in the Arm or Leg",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT04906876",
+    "title": "A Phase 2 Study of 9-ING-41Combined With Chemotherapy in Adolescents and Adults With Advanced Sarcomas",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00740597",
+    "title": "Intensity-Modulated Radiation Therapy in Treating Patients Undergoing Surgery for Stage IB, Stage II, or Stage III Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT07646080",
+    "title": "Exploratory Study on Toripalimab and Anlotinib Combined With Standard Chemotherapy for Refractory Dermatofibrosarcoma Protuberans",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": true,
+    "intervention": "特瑞普利单抗 + 安罗替尼",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT06526897",
+    "title": "Evaluation of Chest CT Versus Chest X-Ray for Lung Surveillance After Curative-Intent Resection of High-Risk Truncal-Extremity Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00173355",
+    "title": "Clinical Outcome of Pediatric Dermatofibrosarcoma Protuberans",
+    "phase": "观察性",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00334854",
+    "title": "Ifosfamide and Doxorubicin, Radiation Therapy, and/or Surgery in Treating Young Patients With Localized Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT01653028",
+    "title": "Alisertib in Treating Patients With Advanced or Metastatic Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT03009201",
+    "title": "Ribociclib and Doxorubicin in Treating Patients With Metastatic or Advanced Soft Tissue Sarcomas That Cannot Be Removed by Surgery",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT02180867",
+    "title": "Radiation Therapy With or Without Combination Chemotherapy or Pazopanib Before Surgery in Treating Patients With Newly Diagnosed Non-rhabdomyosarcoma Soft Tissue Sarcomas That Can Be Removed by Surgery",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00243191",
+    "title": "Neoadjuvant Imatinib in Dermatofibrosarcoma Protuberans",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "伊马替尼",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT03425279",
+    "title": "CAB-AXL-ADC Safety and Efficacy Study in Adult and Adolescent Patients With Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00154388",
+    "title": "Phase II Study of Imatinib Mesylate in Patients With Life Threatening Malignant Rare Diseases",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "伊马替尼",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT06239272",
+    "title": "NRSTS2021, A Risk Adapted Study Evaluating Maintenance Pazopanib, Limited Margin, Dose-Escalated Radiation Therapy and Selinexor in Non-Rhabdomyosarcoma Soft Tissue Sarcoma (NRSTS)",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT07944105",
+    "title": "SPARK UPS/MFS: Study Of BET Inhibition With ZEN003694 To Potentiate Anti-Tumor Responses With Radiotherapy To Kickstart Abscopal Effect In Metastatic Undifferentiated Pleomorphic Sarcoma (UPS) And Myxofibrosarcoma (MFS).",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00474994",
+    "title": "Sunitinib in Treating Patients With Metastatic, Locally Advanced, or Locally Recurrent Sarcomas",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT06789172",
+    "title": "A Phase 1, First-in-human Study of OKN4395 and Pembrolizumab in Patients With Solid Tumors",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00122473",
+    "title": "Imatinib in Dermatofibrosarcoma Protuberans (DFSP)",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "伊马替尼",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT06370871",
+    "title": "Brightline-3: A Study to Find Out Whether Brigimadlin in Combination With Ezabenlimab Helps People With Advanced Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT04480502",
+    "title": "ENVASARC: Envafolimab And Envafolimab With Ipilimumab In Patients With Undifferentiated Pleomorphic Sarcoma Or Myxofibrosarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT05711615",
+    "title": "Testing Low-Dose Common Chemotherapy (Liposomal Doxorubicin) in Combination With an Anti-Cancer Drug, Peposertib, in Advanced Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT07169344",
+    "title": "Hypofractionated, 3-week, Preoperative Proton or X-ray Radiotherapy for Patients With Localized Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00084630",
+    "title": "Imatinib Mesylate in Treating Patients With Locally Recurrent or Metastatic Dermatofibrosarcoma Protuberans",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "伊马替尼",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00171912",
+    "title": "Imatinib Mesylate in Patients With Various Types of Malignancies Involving Activated Tyrosine Kinase Enzymes",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "伊马替尼",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT04242238",
+    "title": "Study of DCC-3014 in Combination With Avelumab in Patients With Advanced or Metastatic Sarcomas",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT01046487",
+    "title": "Imatinib Mesylate And Cyclophosphamide In Metronomic Administration: Dose Escalation Study Of Imatinib Mesylate",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "伊马替尼",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00085475",
+    "title": "Imatinib Mesylate in Treating Patients With Locally Advanced or Metastatic Dermatofibrosarcoma Protuberans or Giant Cell Fibroblastoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "伊马替尼",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT01962103",
+    "title": "Study to Find a Safe Dose and Show Early Clinical Activity of Weekly Nab-paclitaxel in Pediatric Patients With Recurrent/ Refractory Solid Tumors",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT07173972",
+    "title": "Dose-escalated, Hypofractionated, Definitive Proton Radiotherapy for Patients With Inoperable Soft Tissue Sarcoma.",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00659360",
+    "title": "AZD0530 in Treating Patients With Recurrent Locally Advanced or Metastatic Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT03651375",
+    "title": "Hypofractionated Radiotherapy With Sequential Chemotherapy in Marginally Resectable Soft Tissue Sarcomas of Extremities or Trunk Wall",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00346164",
+    "title": "Observation, Radiation Therapy, Combination Chemotherapy, and/or Surgery in Treating Young Patients With Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT05116800",
+    "title": "Phase 2 Study of 9-ING-41 With Chemotherapy in Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00334984",
+    "title": "Glutamine in Preventing Oral Mucositis in Patients Receiving Chemotherapy for Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT03381846",
+    "title": "Treatment of Dermatofibrosarcoma Protuberans in Patients 10 Years and Younger",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT02584309",
+    "title": "Doxorubicin With Upfront Dexrazoxane for the Treatment of Advanced or Metastatic Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT00720174",
+    "title": "Cixutumumab and Doxorubicin Hydrochloride in Treating Patients With Unresectable, Locally Advanced, or Metastatic Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT01059656",
+    "title": "Phase II Pazopanib Study in Advanced Dermatofibrosarcomas",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT06610071",
+    "title": "NIFR Image-guided Surgery for Malignant Soft Tissue Tumor With Low-dose SWIG Technique",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": true,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT02310503",
+    "title": "Spanish Registry of Mohs Surgery",
+    "phase": "观察性",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT01154452",
+    "title": "Vismodegib and Gamma-Secretase/Notch Signalling Pathway Inhibitor RO4929097 in Treating Patients With Advanced or Metastatic Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT02601209",
+    "title": "Sapanisertib or Pazopanib Hydrochloride in Treating Patients With Locally Advanced or Metastatic Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  },
+  {
+    "trial_id": "NCT04420975",
+    "title": "Nivolumab and BO-112 Before Surgery for the Treatment of Resectable Soft Tissue Sarcoma",
+    "phase": "II/III期",
+    "status": "招募中",
+    "has_china_site": false,
+    "intervention": "靶向/化疗/免疫方案",
+    "brief_criteria": "经组织学确诊的隆突性皮肤纤维肉瘤 (DFSP) 或浅表肉瘤",
+    "snapshot_date": "2026-11-23"
+  }
+]
